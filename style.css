@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+  padding: 0;  
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Merriweather Sans", sans-serif;
+  background-color:  #DAB6FC;
+}
+
+header {
+  text-align: center;
+  background-color: black;
+  color: white;
+  padding: 3rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+h2 {
+  padding: 3rem;
+  text-align: center;
+}
+
+.colunas {
+  padding: 2rem;
+  columns: 3;
+  column-gap: 30px;
+}
+
+img {
+  width: 20rem;
+  height: 25rem;
+  margin-bottom: 40px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+img:hover {
+  transform: scale(1.0) rotate(1deg);
+  filter: brightness(1.2);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+h3 {
+  padding: 2rem;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.button {
+  margin-left: px;
+  background-color: blueviolet;
+  border-radius: 3px;
+  text-decoration: none;
+  color: white;
+  display: inline-block;
+  width: 120px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+}
+
+.button:hover {
+  background-color: black;
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+li {
+  list-style-type:none;
+}
